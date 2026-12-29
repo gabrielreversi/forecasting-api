@@ -66,3 +66,7 @@ docker compose up --build
 ```bash
 poetry run pytest
 ```
+
+## CI
+
+The GitHub Actions workflow in `.github/workflows/ci.yml` runs on pushes to `main` and on pull requests. It runs the tests, builds the Docker image, and checks that the container responds on `/health`.
