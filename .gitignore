@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+.env.*
+
+# Data & model artifacts (keep folders via .gitkeep)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Notebooks checkpoints
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# DS
+/data
+/notebooks
+poetry.toml
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Model artifacts saved outside models/
+*.joblib
+*.pkl
+*.pickle
+
+# Local Docker overrides
+compose.override.yaml
+
